@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "deep_research": "./graph.py:build_app"
+  },
+  "env": ".env"
+}

@@ -1,0 +1,15 @@
+# Secrets — never in git
+.env
+
+# Virtual environment
+.venv/
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Generated reports (demo output, not code)
+reports/
+
+# LangGraph Studio / dev server local state (langgraph dev)
+.langgraph_api/

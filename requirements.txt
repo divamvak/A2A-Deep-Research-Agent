@@ -1,0 +1,11 @@
+# Pinned versions — exactly what this project is developed and tested against.
+# Install: uv pip install --python .venv/bin/python -r requirements.txt
+
+langgraph==1.2.6              # StateGraph, conditional edges, the reflection loop
+langchain-core==1.4.8         # messages, structured output base
+langchain-anthropic==1.4.6    # ChatAnthropic (Opus for reasoning, Haiku for summaries)
+langchain-tavily==0.2.18      # web search tool (one Tavily call per sub-question)
+python-dotenv==1.2.2          # load ANTHROPIC_API_KEY / TAVILY_API_KEY / LangSmith vars
+
+# --- A2A extension (a2a_service/) — expose the agent over the A2A protocol ---
+a2a-sdk[http-server]==1.1.0   # Agent Card, Task lifecycle, JSON-RPC server (brings starlette + uvicorn)
